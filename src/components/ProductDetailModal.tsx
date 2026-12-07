@@ -37,7 +37,7 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
   const emailUrl = getEmailMailtoUrl(product.name);
 
   const quoteSubject = `Official B2B Price Quote Request - ${product.name}`;
-  const quoteBody = `Hello PRT Global Supply Team,\n\nI am requesting an official price quote for ${product.name}.\n\nPlease provide pricing details, lead times, and available supply grades.\n\nRequired Volume / Quantity:\nDelivery Location:\nCompany Name:\n\nThank you.`;
+  const quoteBody = `Hello PRT Globle Team,\n\nI am requesting an official price quote for ${product.name}.\n\nPlease provide pricing details, lead times, and available supply grades.\n\nRequired Volume / Quantity:\nDelivery Location:\nCompany Name:\n\nThank you.`;
   const quoteMailUrl = getEmailMailtoUrl(product.name, quoteSubject, quoteBody);
 
   const handleRequestQuote = (e: React.MouseEvent) => {

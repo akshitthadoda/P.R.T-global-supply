@@ -318,7 +318,7 @@ export const CatalogView: React.FC<CatalogViewProps> = ({
             INTERESTED IN THIS PRODUCT?
           </h2>
           <p className="text-sm text-white/80 font-body leading-relaxed">
-            Contact PRT Global Supply directly for product information, available grades, specifications and supply details.
+            Contact PRT Globle directly for product information, available grades, specifications and supply details.
           </p>
         </div>
 

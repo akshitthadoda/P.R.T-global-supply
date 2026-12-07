@@ -7,11 +7,11 @@ export const getWhatsAppUrl = (productName?: string, customText?: string) => {
   }
 
   if (!productName) {
-    const generalMessage = "Hello PRT Global Supply, I would like to enquire about your industrial materials.";
+    const generalMessage = "Hello PRT Globle, I would like to enquire about your industrial materials.";
     return `https://wa.me/${WHATSAPP_PHONE_RAW}?text=${encodeURIComponent(generalMessage)}`;
   }
 
-  const message = `Hello PRT Global Supply, I am interested in ${productName}. Please share the available grades, specifications, applications and packaging information.`;
+  const message = `Hello PRT Globle, I am interested in ${productName}. Please share the available grades, specifications, applications and packaging information.`;
 
   return `https://wa.me/${WHATSAPP_PHONE_RAW}?text=${encodeURIComponent(message)}`;
 };

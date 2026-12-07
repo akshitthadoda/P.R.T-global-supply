@@ -50,7 +50,7 @@ export const Header: React.FC<HeaderProps> = ({
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
                 className="h-8 w-8 md:h-9 md:w-9 shrink-0 transition-transform duration-200 group-hover:scale-105"
-                aria-label="PRT Global Supply Logo"
+                aria-label="PRT Globle Logo"
               >
                 {/* Globe Sphere */}
                 <circle cx="56" cy="62" r="36" stroke="#ffdcc3" strokeWidth="4.5" strokeLinecap="round"/>
@@ -68,7 +68,7 @@ export const Header: React.FC<HeaderProps> = ({
                 <path d="M 90 18 L 108 30 L 88 38 Z" fill="#ffffff"/>
               </svg>
               <span className="font-headline font-extrabold text-lg sm:text-xl md:text-2xl tracking-tight text-white group-hover:text-[#ffdcc3] transition-colors whitespace-nowrap">
-                PRT Global Supply
+                PRT Globle
               </span>
             </div>
           </div>
@@ -134,7 +134,7 @@ export const Header: React.FC<HeaderProps> = ({
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Contact PRT Global Supply on WhatsApp"
+              aria-label="Contact PRT Globle on WhatsApp"
               className="hidden lg:flex items-center gap-2 bg-[#25D366]/15 hover:bg-[#25D366]/25 border border-[#25D366]/40 text-white px-2.5 py-1.5 rounded transition-all group"
             >
               <svg className="w-4 h-4 fill-[#25D366] group-hover:scale-110 transition-transform" viewBox="0 0 24 24">
@@ -149,7 +149,7 @@ export const Header: React.FC<HeaderProps> = ({
             {/* Header Email Option */}
             <a
               href={emailMailto}
-              aria-label="Email PRT Global Supply"
+              aria-label="Email PRT Globle"
               className="hidden sm:flex items-center gap-1.5 bg-white/10 hover:bg-white/20 border border-white/20 text-white px-2.5 py-1.5 rounded transition-all group"
             >
               <span className="material-symbols-outlined text-[#ffdcc3] text-base group-hover:scale-110 transition-transform">

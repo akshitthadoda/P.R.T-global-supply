@@ -25,7 +25,7 @@ export const Footer: React.FC<FooterProps> = ({ setActiveTab }) => {
                   fill="none"
                   xmlns="http://www.w3.org/2000/svg"
                   className="h-9 w-9 shrink-0 transition-transform duration-200 group-hover:scale-105"
-                  aria-label="PRT Global Supply Logo"
+                  aria-label="PRT Globle Logo"
                 >
                   <circle cx="56" cy="62" r="36" stroke="#ffdcc3" strokeWidth="4.5" strokeLinecap="round"/>
                   <ellipse cx="56" cy="62" rx="36" ry="14" stroke="#ffdcc3" strokeWidth="3.5" strokeDasharray="4 2"/>
@@ -37,7 +37,7 @@ export const Footer: React.FC<FooterProps> = ({ setActiveTab }) => {
                 </svg>
                 <div className="flex flex-col">
                   <span className="font-headline font-extrabold text-xl tracking-tight text-white group-hover:text-[#ffdcc3] transition-colors leading-tight">
-                    PRT Global Supply
+                    PRT Globle
                   </span>
                   <span className="text-[11px] font-headline font-medium text-[#ffdcc3] tracking-normal">
                     Your Trusted Paper & Chemical Partner
@@ -156,7 +156,7 @@ export const Footer: React.FC<FooterProps> = ({ setActiveTab }) => {
 
           {/* Bottom Bar */}
           <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-white/60 font-body">
-            <p>© 2026 PRT Global Supply. All Rights Reserved.</p>
+            <p>© 2026 PRT Globle. All Rights Reserved.</p>
             <div className="flex flex-wrap items-center gap-6">
               <button
                 onClick={() => setModalType('terms')}
@@ -204,7 +204,7 @@ export const Footer: React.FC<FooterProps> = ({ setActiveTab }) => {
               {modalType === 'terms' ? (
                 <>
                   <p>
-                    <strong>1. B2B Commercial Scope:</strong> PRT Global Supply operates as an industrial sourcing and supply coordination partner. Product descriptions, specifications, and grade references provided on this platform are for commercial guidance.
+                    <strong>1. B2B Commercial Scope:</strong> PRT Globle operates as an industrial sourcing and supply coordination partner. Product descriptions, specifications, and grade references provided on this platform are for commercial guidance.
                   </p>
                   <p>
                     <strong>2. Inquiries & Quotations:</strong> All commercial inquiries submitted via the website or WhatsApp do not constitute binding sale contracts until formal proforma invoices or purchase agreements are agreed upon by both parties.
@@ -216,7 +216,7 @@ export const Footer: React.FC<FooterProps> = ({ setActiveTab }) => {
               ) : (
                 <>
                   <p>
-                    <strong>1. Information Collection:</strong> PRT Global Supply respects business client confidentiality. Information submitted via direct email or WhatsApp is used solely for responding to product inquiries and managing commercial orders.
+                    <strong>1. Information Collection:</strong> PRT Globle respects business client confidentiality. Information submitted via direct email or WhatsApp is used solely for responding to product inquiries and managing commercial orders.
                   </p>
                   <p>
                     <strong>2. Data Protection:</strong> We do not sell, rent, or distribute client contact details or commercial specifications to third parties, except as required for logistics and export documentation.

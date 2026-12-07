@@ -20,7 +20,7 @@ export const MobileBottomNav: React.FC<MobileBottomNavProps> = ({
         href={whatsappUrl}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Contact PRT Global Supply on WhatsApp"
+        aria-label="Contact PRT Globle on WhatsApp"
         className="flex flex-col items-center justify-center p-1 text-[#25D366] hover:text-[#20ba5a] transition-colors"
       >
         <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">

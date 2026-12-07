@@ -20,7 +20,7 @@ export const InfoPages: React.FC<InfoPagesProps> = ({ activeTab, setActiveTab })
             Get in Touch
           </span>
           <h1 className="text-3xl md:text-5xl font-headline font-extrabold text-[#081c34]">
-            Contact PRT Global Supply
+            Contact PRT Globle
           </h1>
           <p className="text-sm text-[#44474d] font-body leading-relaxed">
             Connect directly with our sales team and technical advisers for product inquiries, material grades, and supply support.
@@ -54,7 +54,7 @@ export const InfoPages: React.FC<InfoPagesProps> = ({ activeTab, setActiveTab })
                 </a>
               </div>
               <p className="text-xs text-[#44474d] leading-relaxed">
-                Chat with PRT Global Supply for direct technical assistance, product specifications, and general inquiries.
+                Chat with PRT Globle for direct technical assistance, product specifications, and general inquiries.
               </p>
             </div>
 
@@ -151,7 +151,7 @@ export const InfoPages: React.FC<InfoPagesProps> = ({ activeTab, setActiveTab })
             Corporate Profile
           </span>
           <h1 className="text-3xl md:text-5xl font-headline font-extrabold text-[#081c34]">
-            About PRT Global Supply
+            About PRT Globle
           </h1>
           <p className="text-sm text-[#44474d] font-body leading-relaxed">
             Distributor and sourcing partner for industrial polymer raw materials, color masterbatches, and paper products.
@@ -173,7 +173,7 @@ export const InfoPages: React.FC<InfoPagesProps> = ({ activeTab, setActiveTab })
               Industrial Raw Materials & Sourcing Support
             </h2>
             <p className="text-xs text-[#44474d] font-body leading-relaxed">
-              PRT Global Supply connects polymer resin manufacturers, masterbatch producers, and paper mills with industrial processing clients worldwide.
+              PRT Globle connects polymer resin manufacturers, masterbatch producers, and paper mills with industrial processing clients worldwide.
             </p>
             <p className="text-xs text-[#44474d] font-body leading-relaxed">
               Our B2B team provides structured product information, direct communication, and product selection assistance to help industrial buyers source suitable materials for their manufacturing needs.
@@ -248,7 +248,7 @@ export const InfoPages: React.FC<InfoPagesProps> = ({ activeTab, setActiveTab })
             Supply Chain
           </span>
           <h1 className="text-3xl md:text-5xl font-headline font-extrabold text-[#081c34]">
-            Global Direct Sourcing
+            Globle Direct Sourcing
           </h1>
           <p className="text-sm text-[#44474d] font-body leading-relaxed">
             Connecting industrial customers with reliable raw material sources worldwide.

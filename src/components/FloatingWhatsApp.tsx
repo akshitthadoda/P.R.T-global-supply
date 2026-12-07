@@ -43,7 +43,7 @@ export const FloatingWhatsApp: React.FC<FloatingContactProps> = ({ onContactClic
 
           <a
             href={emailMailto}
-            aria-label="Email PRT Global Supply"
+            aria-label="Email PRT Globle"
             className="flex items-center gap-2.5 bg-white/10 hover:bg-white/20 text-white p-2.5 rounded-xl font-headline font-bold text-xs uppercase tracking-wider transition-all border border-white/20 active:scale-95"
           >
             <span className="material-symbols-outlined text-lg text-[#ffdcc3]">mail</span>
@@ -69,7 +69,7 @@ export const FloatingWhatsApp: React.FC<FloatingContactProps> = ({ onContactClic
           href={whatsappUrl}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="Contact PRT Global Supply on WhatsApp"
+          aria-label="Contact PRT Globle on WhatsApp"
           className="bg-[#25D366] hover:bg-[#20ba5a] text-white p-3 md:p-3.5 rounded-full shadow-2xl transition-all duration-300 hover:scale-105 active:scale-95 flex items-center justify-center focus:outline-none focus:ring-4 focus:ring-[#25D366]/40"
         >
           <svg className="w-6 h-6 md:w-7 md:h-7 fill-current" viewBox="0 0 24 24">

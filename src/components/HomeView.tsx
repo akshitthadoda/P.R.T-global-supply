@@ -41,18 +41,18 @@ export const HomeView: React.FC<HomeViewProps> = ({
           <div className="lg:col-span-7 xl:col-span-7 space-y-6">
             <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md border border-white/20 px-3.5 py-1.5 rounded text-xs font-mono text-[#ffdcc3] uppercase tracking-wider">
               <span className="material-symbols-outlined text-sm">public</span>
-              <span>GLOBAL INDUSTRIAL MATERIAL SOURCING & SUPPLY</span>
+              <span>GLOBLE INDUSTRIAL MATERIAL SOURCING & SUPPLY</span>
             </div>
 
             <h1 className="font-headline font-extrabold text-3xl sm:text-4xl md:text-5xl lg:text-5xl xl:text-6xl text-white tracking-tight leading-[1.15]">
               Industrial Materials.<br />
-              Global Sourcing.<br />
+              Globle Sourcing.<br />
               Reliable Supply.
             </h1>
 
             <div className="space-y-2 text-white/85 text-base md:text-lg max-w-2xl font-body leading-relaxed">
               <p>
-                PRT Global Supply provides industrial raw material sourcing and B2B supply support for manufacturers, processors, converters, distributors and industrial buyers.
+                PRT Globle provides industrial raw material sourcing and B2B supply support for manufacturers, processors, converters, distributors and industrial buyers.
               </p>
               <p className="text-sm md:text-base text-white/75">
                 Our product portfolio includes EVA resin, masterbatch solutions, plastic additives, filler materials and paper products.
@@ -106,7 +106,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                     target.src = '/prt-image.png';
                   }
                 }}
-                alt="PRT Global Supply polymer raw materials, warehouse logistics, and industrial supply facility"
+                alt="PRT Globle polymer raw materials, warehouse logistics, and industrial supply facility"
                 className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 ease-out"
                 loading="eager"
                 referrerPolicy="no-referrer"
@@ -121,9 +121,9 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 <div className="flex items-center justify-between border-b border-white/15 pb-2">
                   <span className="text-[10px] font-headline uppercase font-bold text-[#ffdcc3] tracking-widest flex items-center gap-1.5">
                     <span className="w-2 h-2 rounded-full bg-[#25D366] animate-pulse"></span>
-                    GLOBAL INDUSTRIAL MATERIAL SUPPLY
+                    GLOBLE INDUSTRIAL MATERIAL SUPPLY
                   </span>
-                  <span className="text-[10px] font-mono font-bold text-white/70">PRT GLOBAL</span>
+                  <span className="text-[10px] font-mono font-bold text-white/70">PRT GLOBLE</span>
                 </div>
                 <div className="grid grid-cols-2 gap-2 text-xs">
                   <div>
@@ -153,11 +153,11 @@ export const HomeView: React.FC<HomeViewProps> = ({
         </div>
       </section>
 
-      {/* 2. WHY PRT GLOBAL SUPPLY (6 TRUST CARDS) */}
+      {/* 2. WHY PRT GLOBLE (6 TRUST CARDS) */}
       <section className="max-w-[1400px] mx-auto px-4 md:px-8 space-y-8">
         <div className="text-center max-w-3xl mx-auto space-y-2">
           <span className="text-xs font-headline font-bold uppercase text-[#476082] tracking-wider">
-            WHY PRT GLOBAL SUPPLY
+            WHY PRT GLOBLE
           </span>
           <h2 className="text-2xl md:text-4xl font-headline font-extrabold text-[#081c34]">
             A Practical Approach to Industrial Supply
