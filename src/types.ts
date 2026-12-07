@@ -45,6 +45,17 @@ export interface ContactForm {
   message: string;
 }
 
+export interface EnquiryFormData {
+  customerName: string;
+  companyName: string;
+  email: string;
+  phone: string;
+  productRequired: string;
+  quantity: string;
+  deliveryLocation: string;
+  specifications: string;
+}
+
 export type ViewTab = 'home' | 'products' | 'about' | 'sourcing' | 'contact';
 
 export interface FilterState {

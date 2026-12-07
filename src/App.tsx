@@ -1,5 +1,5 @@
-import React, { useState, useMemo } from 'react';
-import { ViewTab, Product, FilterState } from './types';
+import React, { useState, useEffect } from 'react';
+import { ViewTab, Product, FilterState, Category } from './types';
 import { PRODUCTS } from './data/products';
 import { Header } from './components/Header';
 import { MobileBottomNav } from './components/MobileBottomNav';
@@ -10,9 +10,18 @@ import { ProductDetailModal } from './components/ProductDetailModal';
 import { InfoPages } from './components/InfoPages';
 import { FloatingWhatsApp } from './components/FloatingWhatsApp';
 
+const PAGE_TITLES: Record<ViewTab, string> = {
+  home: 'PRT Globle | Industrial Raw Materials Sourcing & B2B Supply',
+  products: 'Product Catalogue | PRT Globle',
+  about: 'About Us | PRT Globle',
+  sourcing: 'Direct Sourcing Process | PRT Globle',
+  contact: 'Contact & Request a Quote | PRT Globle',
+};
+
 export function App() {
   const [activeTab, setActiveTab] = useState<ViewTab>('home');
   const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
+  const [quoteProduct, setQuoteProduct] = useState<string>('');
 
   const [filterState, setFilterState] = useState<FilterState>({
     category: 'All Products',
@@ -22,68 +31,29 @@ export function App() {
     viewMode: 'grid',
   });
 
-  // Filtered and Sorted Products
-  const filteredProducts = useMemo(() => {
-    let result = [...PRODUCTS];
+  // Update document title and scroll cleanly to top when switching views
+  useEffect(() => {
+    document.title = PAGE_TITLES[activeTab];
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }, [activeTab]);
 
-    // Category filter
-    if (filterState.category !== 'All Products') {
-      result = result.filter((p) => {
-        if (filterState.category === 'Plastic Raw Materials') {
-          return p.category === 'Plastic Raw Materials' || p.category === 'EVA Resin';
-        }
-        if (filterState.category === 'EVA Resin') {
-          return p.category === 'EVA Resin' || p.name.includes('EVA');
-        }
-        if (filterState.category === 'Masterbatch') {
-          return p.category.includes('Masterbatch');
-        }
-        return p.category === filterState.category;
-      });
-    }
-
-    // Application filter
-    if (filterState.applications.length > 0) {
-      result = result.filter((p) =>
-        filterState.applications.some((app) => p.applications.includes(app))
-      );
-    }
-
-    // Search query filter
-    if (filterState.searchQuery.trim() !== '') {
-      const q = filterState.searchQuery.toLowerCase();
-      result = result.filter(
-        (p) =>
-          p.name.toLowerCase().includes(q) ||
-          p.description.toLowerCase().includes(q) ||
-          p.category.toLowerCase().includes(q) ||
-          p.specs.some(
-            (s) =>
-              s.property.toLowerCase().includes(q) || s.value.toLowerCase().includes(q)
-          )
-      );
-    }
-
-    // Sort By
-    if (filterState.sortBy === 'Name (A-Z)') {
-      result.sort((a, b) => a.name.localeCompare(b.name));
-    } else if (filterState.sortBy === 'Category') {
-      result.sort((a, b) => a.category.localeCompare(b.category));
-    }
-
-    return result;
-  }, [filterState]);
-
-  // Set category filter from home page click
-  const handleSelectCategoryFromHome = (cat: string) => {
+  // Select category from Home or Footer and open Products catalog
+  const handleSelectCategory = (cat: string) => {
     setFilterState((prev) => ({
       ...prev,
-      category: cat as FilterState['category'],
+      category: cat as Category,
+      searchQuery: '',
     }));
   };
 
+  // Navigate to Contact enquiry form with an optional pre-selected product
+  const handleNavigateToQuote = (productName?: string) => {
+    setQuoteProduct(productName || '');
+    setActiveTab('contact');
+  };
+
   return (
-    <div className="min-h-screen flex flex-col bg-[#f7f9fc] text-[#191c1e]">
+    <div className="min-h-screen flex flex-col bg-[#F5F7FA] text-[#1F2937]">
       {/* Primary Sticky Header */}
       <Header
         activeTab={activeTab}
@@ -99,34 +69,42 @@ export function App() {
         {activeTab === 'home' && (
           <HomeView
             setActiveTab={setActiveTab}
-            onSelectProduct={(p) => setSelectedProduct(p)}
-            featuredProducts={PRODUCTS}
-            setSelectedCategory={handleSelectCategoryFromHome}
+            setSelectedCategory={handleSelectCategory}
           />
         )}
 
         {activeTab === 'products' && (
           <CatalogView
-            products={filteredProducts}
+            products={PRODUCTS}
             filterState={filterState}
             setFilterState={setFilterState}
             onSelectProduct={(p) => setSelectedProduct(p)}
+            onNavigateContact={handleNavigateToQuote}
+            setActiveTab={setActiveTab}
           />
         )}
 
         {['about', 'sourcing', 'contact'].includes(activeTab) && (
-          <InfoPages activeTab={activeTab} setActiveTab={setActiveTab} />
+          <InfoPages
+            activeTab={activeTab}
+            setActiveTab={setActiveTab}
+            preselectedProduct={quoteProduct}
+          />
         )}
       </main>
 
-      {/* Product Detail Modal */}
+      {/* Product Specification Modal */}
       <ProductDetailModal
         product={selectedProduct}
         onClose={() => setSelectedProduct(null)}
+        onRequestQuote={handleNavigateToQuote}
       />
 
       {/* Footer */}
-      <Footer setActiveTab={setActiveTab} />
+      <Footer
+        setActiveTab={setActiveTab}
+        onSelectCategory={handleSelectCategory}
+      />
 
       {/* Mobile Sticky Action Bar */}
       <MobileBottomNav setActiveTab={setActiveTab} />
